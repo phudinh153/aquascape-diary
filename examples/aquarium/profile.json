@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "language": "en+vi",
+  "location": "Ho Chi Minh City, Vietnam",
+  "climate_note": "Hot all year; room water often 28-31°C without cooling",
+  "currency": "VND",
+  "preferences": {
+    "budget": "low",
+    "effort": "low, often away for a few days",
+    "water_changes": "top-up only; avoid frequent changes",
+    "research": "cite sources, Vietnamese first"
+  },
+  "default_tank": "nano-10l"
+}

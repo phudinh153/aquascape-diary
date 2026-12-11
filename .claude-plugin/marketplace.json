@@ -1,0 +1,11 @@
+{
+  "name": "nano-tank",
+  "owner": { "name": "phudinh153" },
+  "plugins": [
+    {
+      "name": "nano-tank",
+      "source": "./",
+      "description": "Nano aquarium memory, milestones, researched care advice and fish health triage."
+    }
+  ]
+}

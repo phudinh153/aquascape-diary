@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# your own tank data, if you run the plugin inside this repo
+/aquarium/

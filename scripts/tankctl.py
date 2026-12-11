@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""tankctl: small, dependency-free helper for nano-tank state files.
+"""tankctl: small, dependency-free helper for Aquascape Diary state files.
 
 Commands
   status   <tank.json> [--today YYYY-MM-DD] [--json]

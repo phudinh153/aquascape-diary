@@ -1,4 +1,4 @@
-# nano-tank data schema (v1)
+# Aquascape Diary data schema (v1)
 
 All files are UTF-8 JSON or Markdown. Dates are `YYYY-MM-DD`. Unknown values are `null`; omit fields you don't need.
 

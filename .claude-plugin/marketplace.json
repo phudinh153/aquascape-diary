@@ -1,11 +1,14 @@
 {
-  "name": "nano-tank",
-  "owner": { "name": "phudinh153" },
+  "name": "aquascape-diary",
+  "owner": {
+    "name": "phudinh153"
+  },
+  "description": "Aquascape Diary: an aquarium diary, milestone tracker and researched care tutor for Claude.",
   "plugins": [
     {
-      "name": "nano-tank",
+      "name": "aquascape-diary",
       "source": "./",
-      "description": "Nano aquarium memory, milestones, researched care advice and fish health triage."
+      "description": "Aquarium memory, milestones, localised researched care advice and fish health triage."
     }
   ]
 }

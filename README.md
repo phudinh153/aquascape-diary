@@ -1,4 +1,6 @@
-# Nano Tank Keeper
+# Aquascape Diary
+
+![Aquascape Diary icon](.claude-plugin/icon.png)
 
 A Claude plugin for nano aquarium keepers. It remembers everything in your tank, tracks milestones for every fish, shrimp, snail and plant, gives researched low-cost care advice localised to your country (local-language sources, climate and shops first), and triages fish health from photos.
 
@@ -8,10 +10,10 @@ Built for small (5–30 L) planted tanks kept by busy people in hot climates, on
 
 | Skill | Use it when | Command |
 |---|---|---|
-| `tank-keeper` | You add, lose, buy or notice anything, or log a reading. It updates `tank.json` and the journal, and creates milestones for new arrivals. | `/nano-tank:tank-keeper` (also triggers automatically) |
-| `tank-status` | "How's my tank?", "What should I do today?", or after a trip away. Shows overdue checks, routine tasks and milestones passed. | `/nano-tank:tank-status` |
-| `care-advice` | Any care question: stocking, compatibility, heat, algae, feeding. Researches the web, checks sources from your country and language first, cites links, and fits the answer to your tank, climate and local shops. | `/nano-tank:care-advice` |
-| `health-check` | You share a photo or video, or report symptoms. Describes what's visible, ranks likely causes with a confidence level, suggests safe first steps, and schedules a recheck. | `/nano-tank:health-check` |
+| `tank-keeper` | You add, lose, buy or notice anything, or log a reading. It updates `tank.json` and the journal, and creates milestones for new arrivals. | `/aquascape-diary:tank-keeper` (also triggers automatically) |
+| `tank-status` | "How's my tank?", "What should I do today?", or after a trip away. Shows overdue checks, routine tasks and milestones passed. | `/aquascape-diary:tank-status` |
+| `care-advice` | Any care question: stocking, compatibility, heat, algae, feeding. Researches the web, checks sources from your country and language first, cites links, and fits the answer to your tank, climate and local shops. | `/aquascape-diary:care-advice` |
+| `health-check` | You share a photo or video, or report symptoms. Describes what's visible, ranks likely causes with a confidence level, suggests safe first steps, and schedules a recheck. | `/aquascape-diary:health-check` |
 
 Milestones turn tank keeping into small wins, for example:
 
@@ -42,16 +44,23 @@ python3 scripts/tankctl.py plan     fish_new_arrival --start 2026-12-08
 python3 scripts/tankctl.py validate aquarium/nano-10l/tank.json
 ```
 
+## What it runs, sends and stores
+
+- **Stores**: only local files in an `aquarium/` folder in your working directory (or `~/aquarium/`). Nothing is uploaded by the plugin. In claude.ai chat, it uses Claude's own memory instead.
+- **Runs**: `scripts/tankctl.py`, a small Python script that uses only the standard library and reads or writes nothing but the tank file you give it.
+- **Fetches**: the `care-advice` and `health-check` skills ask Claude to search the web with its own search tools so that answers come with sources. Searches contain species and problem keywords, never your personal details.
+- No hooks, no MCP servers, no network calls of its own, no credentials.
+
 ## Install
 
 **Claude Code** (from GitHub):
 
 ```
-/plugin marketplace add phudinh153/nano-tank
-/plugin install nano-tank@nano-tank
+/plugin marketplace add phudinh153/aquascape-diary
+/plugin install aquascape-diary@aquascape-diary
 ```
 
-**Claude Code** (local folder, for development): `claude --plugin-dir ./nano-tank`
+**Claude Code** (local folder, for development): `claude --plugin-dir ./aquascape-diary`
 
 Then open Claude Code in a folder where you want to keep your `aquarium/` data and say something like *"I just set up a 10 L tank with 3 neon tetras"*.
 

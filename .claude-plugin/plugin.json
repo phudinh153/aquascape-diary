@@ -1,9 +1,22 @@
 {
-  "name": "nano-tank",
-  "displayName": "Nano Tank Keeper",
-  "version": "0.2.0",
-  "description": "Remembers everything in your nano aquarium, tracks milestones for each fish, shrimp and plant, gives researched low-cost care advice (localised to your country: local-language sources, climate and shops first) and triages fish health from photos.",
-  "author": { "name": "phudinh153" },
+  "name": "aquascape-diary",
+  "displayName": "Aquascape Diary",
+  "version": "0.3.0",
+  "description": "A diary and tutor for your aquarium: remembers everything in the tank, tracks milestones for each fish, shrimp and plant, gives researched low-cost care advice localised to your country, and triages fish health from photos.",
+  "author": {
+    "name": "phudinh153"
+  },
+  "homepage": "https://github.com/phudinh153/aquascape-diary",
+  "repository": "https://github.com/phudinh153/aquascape-diary",
   "license": "MIT",
-  "keywords": ["aquarium", "aquascaping", "fishkeeping", "shrimp", "localized", "vietnam"]
+  "keywords": [
+    "aquarium",
+    "aquascaping",
+    "fishkeeping",
+    "shrimp",
+    "planted-tank",
+    "journal",
+    "localized"
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }

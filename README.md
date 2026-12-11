@@ -1,6 +1,6 @@
 # Nano Tank Keeper
 
-A Claude plugin for nano aquarium keepers. It remembers everything in your tank, tracks milestones for every fish, shrimp, snail and plant, gives researched low-cost care advice (Vietnamese sources first), and triages fish health from photos.
+A Claude plugin for nano aquarium keepers. It remembers everything in your tank, tracks milestones for every fish, shrimp, snail and plant, gives researched low-cost care advice localised to your country (local-language sources, climate and shops first), and triages fish health from photos.
 
 Built for small (5–30 L) planted tanks kept by busy people in hot climates, on a low budget and with little time to spare.
 
@@ -10,7 +10,7 @@ Built for small (5–30 L) planted tanks kept by busy people in hot climates, on
 |---|---|---|
 | `tank-keeper` | You add, lose, buy or notice anything, or log a reading. It updates `tank.json` and the journal, and creates milestones for new arrivals. | `/nano-tank:tank-keeper` (also triggers automatically) |
 | `tank-status` | "How's my tank?", "What should I do today?", or after a trip away. Shows overdue checks, routine tasks and milestones passed. | `/nano-tank:tank-status` |
-| `care-advice` | Any care question: stocking, compatibility, heat, algae, feeding. Researches the web, checks Vietnamese sources first, cites links, and fits the answer to your tank. | `/nano-tank:care-advice` |
+| `care-advice` | Any care question: stocking, compatibility, heat, algae, feeding. Researches the web, checks sources from your country and language first, cites links, and fits the answer to your tank, climate and local shops. | `/nano-tank:care-advice` |
 | `health-check` | You share a photo or video, or report symptoms. Describes what's visible, ranks likely causes with a confidence level, suggests safe first steps, and schedules a recheck. | `/nano-tank:health-check` |
 
 Milestones turn tank keeping into small wins, for example:
@@ -55,7 +55,9 @@ python3 scripts/tankctl.py validate aquarium/nano-10l/tank.json
 
 Then open Claude Code in a folder where you want to keep your `aquarium/` data and say something like *"I just set up a 10 L tank with 3 neon tetras"*.
 
-**Bilingual mode**: set `"language": "en+vi"` in `aquarium/profile.json` to get English replies with Vietnamese meanings after uncommon words, such as "moult (lột xác)".
+**Your location**: set `country` (ISO code such as `VN`, `TH`, `US`) and `location` in `aquarium/profile.json`. Advice then uses local climate, local shops and products, and sources in your language first. Bundled locale notes live in `skills/care-advice/references/locales/` (Vietnam so far). For other countries the plugin researches and saves its own `aquarium/locale.md` the first time. Pull requests with new locale files are welcome.
+
+**Bilingual mode**: set `"language": "en+vi"` (or `en+th`, `en+id`...) to get English replies with a translation after uncommon words, such as "moult (lột xác)".
 
 ## Development
 
@@ -67,8 +69,10 @@ claude plugin validate .
 ## Roadmap
 
 - [x] v0.1: memory, milestones, researched advice, photo triage
+- [x] v0.2: advice localised by country (locale files, local-language sources first)
 - [ ] Dogfood for 30 days on a real 10 L tank and fix what's annoying
-- [ ] Share with Vietnamese aquascaping communities and collect feedback
+- [ ] Share with Vietnamese aquascaping communities first and collect feedback
+- [ ] More bundled locales (TH, ID, PH, US...)
 - [ ] Sensor input: ESP32 temperature and TDS readings written to `parameters` with `source: "sensor"`
 - [ ] App, only if there is demand: badges and levels from milestones, reminders, a multi-tank dashboard
 

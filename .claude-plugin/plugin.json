@@ -1,9 +1,9 @@
 {
   "name": "nano-tank",
   "displayName": "Nano Tank Keeper",
-  "version": "0.1.0",
-  "description": "Remembers everything in your nano aquarium, tracks milestones for each fish, shrimp and plant, gives researched low-cost care advice (Vietnamese sources first) and triages fish health from photos.",
+  "version": "0.2.0",
+  "description": "Remembers everything in your nano aquarium, tracks milestones for each fish, shrimp and plant, gives researched low-cost care advice (localised to your country: local-language sources, climate and shops first) and triages fish health from photos.",
   "author": { "name": "phudinh153" },
   "license": "MIT",
-  "keywords": ["aquarium", "aquascaping", "fishkeeping", "shrimp", "vietnam", "thuy-sinh"]
+  "keywords": ["aquarium", "aquascaping", "fishkeeping", "shrimp", "localized", "vietnam"]
 }

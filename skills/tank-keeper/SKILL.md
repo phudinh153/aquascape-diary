@@ -14,7 +14,7 @@ Look for the data folder in this order and use the first that exists:
 2. `~/aquarium/`
 
 If neither exists, ask once whether to create `./aquarium/`, then create it with:
-- `aquarium/profile.json`: who the keeper is (language, location/climate, budget, effort, research preference). See the schema reference.
+- `aquarium/profile.json`: who the keeper is (language, country and city, climate, currency, budget, effort, research preference). See the schema reference.
 - `aquarium/<tank-id>/tank.json`: the current state of one tank.
 - `aquarium/<tank-id>/journal.md`: an append-only log, one line per event.
 - `aquarium/<tank-id>/photos/`: optional, for images the user shares that are worth keeping.
@@ -53,8 +53,10 @@ When the user reports something that meets a milestone's criteria, set `status: 
 
 `profile.language` is one of:
 - `en`: English.
-- `vi`: Vietnamese.
-- `en+vi`: English, and after each uncommon or technical English word add its Vietnamese meaning in brackets, for example "moult (lột xác)", "pecking order (thứ bậc)". Don't translate common words.
+- a language code such as `vi`, `th` or `en`: reply in that language.
+- `en+<code>`, such as `en+vi`: English, and after each uncommon or technical English word add its meaning in that language in brackets, for example "moult (lột xác)", "pecking order (thứ bậc)". Don't translate common words.
+
+When creating `profile.json`, ask where the keeper lives (city and country) if you don't know. Advice, products and climate checks depend on it.
 
 ## Safety and honesty
 

@@ -7,12 +7,17 @@ All files are UTF-8 JSON or Markdown. Dates are `YYYY-MM-DD`. Unknown values are
 | Field | Type | Notes |
 |---|---|---|
 | schema_version | int | `1` |
-| language | `en` \| `vi` \| `en+vi` | Reply language; `en+vi` adds Vietnamese glosses after uncommon English words |
-| location | string | City/country. Drives climate and shop advice |
+| language | string | Reply language code (`en`, `vi`, `th`...) or `en+<code>` for English with translations after uncommon words |
+| country | string | ISO 3166 code such as `VN`. Picks the locale file and the search language |
+| location | string | City (and region). Drives climate and shop advice |
 | climate_note | string | e.g. "hot all year, water 28-31°C" |
 | currency | string | e.g. `VND` |
 | preferences | object | Free-form: budget, effort, water_changes, research, away_often... |
 | default_tank | string | Tank id used when the user doesn't name one |
+
+## aquarium/locale.md (optional)
+
+Local context the plugin researched for the keeper's country and city: climate by season, tap water, local names, shops, communities and rules. Same layout as `skills/care-advice/references/locales/README.md`.
 
 ## aquarium/<tank-id>/tank.json
 

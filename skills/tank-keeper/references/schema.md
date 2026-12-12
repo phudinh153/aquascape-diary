@@ -66,7 +66,7 @@ Local context the plugin researched for the keeper's country and city: climate b
  "due": "2026-12-15", "status": "pending", "done_on": null}
 ```
 
-`status`: `pending`, `done`, `failed`, `skipped`. Generate with `tankctl.py plan <template> --start <date>`.
+`status`: `pending`, `done`, `failed`, `skipped`. Create them from `milestone-templates.md`.
 
 ### Routine
 

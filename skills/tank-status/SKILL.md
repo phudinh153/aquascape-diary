@@ -6,9 +6,14 @@ description: Shows a short dashboard for the user's aquarium, covering checks th
 # Tank status
 
 1. Find the data folder and tank as described in the `tank-keeper` skill (`./aquarium/`, then `~/aquarium/`). If no tank is named, use `profile.default_tank`.
-2. Run:
-   `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/tankctl.py" status aquarium/<tank-id>/tank.json`
-   Add `--json` if you need to reason over the data.
+2. Read `tank.json` and work out, using today's date in the keeper's time zone:
+   - **Overdue**: milestones with `status: "pending"` and a `due` date before today, for active or planned items only (skip items that are `lost` or `rehomed`), with how many days late.
+   - **Due soon**: pending milestones due within the next 3 days.
+   - **Coming up**: the next five pending milestones after that.
+   - **Routine due**: each `routine` task whose `last_done` + `every_days` is today, tomorrow or earlier, or that has never been logged.
+   - **Achievements**: how many milestones are `done` and `failed`, and the last three passed.
+   - **Latest readings**: the last three entries in `parameters`.
+   - **Tank age**: days since `setup_date`.
 3. Read the last ~10 lines of `journal.md` for context.
 4. Reply in the profile language, in this order and kept short:
    - **Today**: up to three concrete actions, most important first. Turn overdue milestones into questions ("Have you seen a moult yet?") so the user can close them.

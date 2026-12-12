@@ -36,28 +36,21 @@ aquarium/
 
 See `skills/tank-keeper/references/schema.md` and a full example in `examples/aquarium/`.
 
-`scripts/tankctl.py` (Python standard library only) runs the deterministic parts:
-
-```bash
-python3 scripts/tankctl.py status   aquarium/nano-10l/tank.json
-python3 scripts/tankctl.py plan     fish_new_arrival --start 2026-12-08
-python3 scripts/tankctl.py validate aquarium/nano-10l/tank.json
-```
+Milestone templates are in `skills/tank-keeper/references/milestone-templates.md`.
 
 ## What it runs, sends and stores
 
 - **Stores**: only local files in an `aquarium/` folder in your working directory (or `~/aquarium/`). Nothing is uploaded by the plugin. In claude.ai chat, it uses Claude's own memory instead.
-- **Runs**: `scripts/tankctl.py`, a small Python script that uses only the standard library and reads or writes nothing but the tank file you give it.
+- **Runs**: no scripts or programs. The plugin is only Markdown instructions, JSON examples and an icon.
 - **Fetches**: the `care-advice` and `health-check` skills ask Claude to search the web with its own search tools so that answers come with sources. Searches contain species and problem keywords, never your personal details.
 - No hooks, no MCP servers, no network calls of its own, no credentials.
 
 ## Install
 
-**Claude Code** (from GitHub):
+**Claude Code** (from GitHub), in a session:
 
 ```
-/plugin marketplace add phudinh153/aquascape-diary
-/plugin install aquascape-diary@aquascape-diary
+/plugin install aquascape-diary --marketplace phudinh153/aquascape-diary
 ```
 
 **Claude Code** (local folder, for development): `claude --plugin-dir ./aquascape-diary`
@@ -71,8 +64,7 @@ Then open Claude Code in a folder where you want to keep your `aquarium/` data a
 ## Development
 
 ```bash
-python3 -m unittest discover -s tests
-claude plugin validate .
+claude plugin validate . --profile directory
 ```
 
 ## Roadmap

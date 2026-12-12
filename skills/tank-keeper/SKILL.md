@@ -35,17 +35,14 @@ The full field list is in `${CLAUDE_PLUGIN_ROOT}/skills/tank-keeper/references/s
    - Prices go in `purchases` with the currency from the profile.
    - Decisions and plans go in `plans`. Replace a plan the user changes; don't keep both.
 4. Append one line to `journal.md`: `- YYYY-MM-DD [tag] what happened`. Tags: setup, livestock, plant, equipment, reading, health, maintenance, milestone, purchase, plan.
-5. Run the validator and fix anything it reports:
-   `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/tankctl.py" validate aquarium/<tank-id>/tank.json`
+5. Check the file before you save it: it must be valid JSON, every item must have a unique `id`, all dates must be `YYYY-MM-DD`, livestock `status` must be one of `planned`, `active`, `lost` or `rehomed`, milestone `status` must be one of `pending`, `done`, `failed` or `skipped`, and `count` must be a whole number. Fix anything that's wrong.
 6. Tell the user in one or two lines what you recorded. Don't paste the whole file.
 
 ## Milestones
 
-When a new animal, plant or tank is added, create its milestones from a template:
+When a new animal, plant or tank is added, create its milestones from a template in `${CLAUDE_PLUGIN_ROOT}/skills/tank-keeper/references/milestone-templates.md`. Each due date is the date it was added plus the template's day count. Work the dates out carefully across month ends.
 
-`python3 "${CLAUDE_PLUGIN_ROOT}/scripts/tankctl.py" plan <template> --start <date-added>`
-
-Templates: `fish_new_arrival`, `shrimp_test_batch`, `shrimp_colony`, `snail_new`, `plant_new`, `tank_cycle`, `tank_stability`. Put the output in that item's `milestones` array (tank-wide ones go in the top-level `milestones`). Adjust days or criteria when research on the species says otherwise, and say why.
+Templates: `fish_new_arrival`, `shrimp_test_batch`, `shrimp_colony`, `snail_new`, `plant_new`, `tank_cycle`, `tank_stability`. Put the milestones in that item's `milestones` array. Tank-wide ones go in the top-level `milestones`. Adjust days or criteria when research on the species says otherwise, and say why.
 
 When the user reports something that meets a milestone's criteria, set `status: "done"` and `done_on`, and congratulate them briefly. A milestone can pass early. If the criteria clearly failed (for example a death in the first week), set `status: "failed"` and help them work out why. Never mark one done on a guess: ask if unsure.
 

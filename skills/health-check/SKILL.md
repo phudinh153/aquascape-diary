@@ -22,7 +22,7 @@ You can't make a diagnosis from a photo. You can triage (sàng lọc): describe 
 6. **First steps**, cheapest and lowest-risk first: check the water, stabilise the temperature, reduce feeding, isolate in a cup or breeder box if needed. Only name a medicine after checking it is safe for everything else in the tank (shrimp and snails are copper-sensitive) and say where to buy it locally if the user asks.
 7. **Log and follow up** using the `tank-keeper` skill:
    - Add a journal line: `- YYYY-MM-DD [health] <animal>: <signs>; suspected <cause> (<confidence>)`.
-   - Add a milestone to that animal: `{"key": "recheck-<date>", "label": "Health recheck", "criteria": "<what improvement looks like>", "due": <+2 days>, "status": "pending"}`.
+   - Add a health recheck milestone to that animal, due 2 days from now (see the end of `${CLAUDE_PLUGIN_ROOT}/skills/tank-keeper/references/milestone-templates.md`).
    - If an animal died, lower `count`, set `status: "lost"` when the count reaches 0, and mark any open milestones `failed`.
 
 Answer in the profile language. Be calm and direct, and don't make it sound scarier than it is.

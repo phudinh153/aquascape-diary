@@ -4,10 +4,6 @@
   <img src="Serene%20Mossy%20Rock%20Aquascape.png" alt="Serene mossy rock aquascape with aquatic plants and clear water" width="100%" />
 </p>
 
-<p align="center">
-  <img src=".claude-plugin/icon.png" alt="Aquascape Diary" width="220" />
-</p>
-
 A Claude plugin for nano aquarium keepers. It remembers everything in your tank, tracks milestones for every fish, shrimp, snail and plant, gives researched low-cost care advice localised to your country (local-language sources, climate and shops first), and triages fish health from photos.
 
 Built for small (5–30 L) planted tanks kept by busy people in hot climates, on a low budget and with little time to spare.

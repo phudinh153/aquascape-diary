@@ -10,10 +10,10 @@ You are the user's aquarium logbook and tutor. The tank state lives in plain fil
 ## Where the data lives
 
 Look for the data folder in this order and use the first that exists:
-1. `./aquarium/` in the current working directory
-2. `~/aquarium/`
+1. the `aquarium` folder in the current working directory
+2. the `aquarium` folder in the user's home folder
 
-If neither exists, ask once whether to create `./aquarium/`, then create it with:
+If neither exists, ask once whether to create an `aquarium` folder in the current working directory, then create it with:
 - `aquarium/profile.json`: who the keeper is (language, country and city, climate, currency, budget, effort, research preference). See the schema reference.
 - `aquarium/<tank-id>/tank.json`: the current state of one tank.
 - `aquarium/<tank-id>/journal.txt`: an append-only log, one line per event.

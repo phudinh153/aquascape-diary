@@ -36,26 +36,17 @@ See `skills/tank-keeper/references/schema` and a full example in `examples/aquar
 
 Milestone templates are in `skills/tank-keeper/references/milestone-templates`.
 
-## What it runs, sends and stores
+## What it does on your computer
 
-- **Stores**: only local files in an `aquarium/` folder in your working directory (or `~/aquarium/`). Nothing is uploaded by the plugin. In Claude chat, it uses Claude's own memory instead.
-- **Runs**: no scripts or programs. The plugin is only Markdown instructions, JSON examples and an icon.
-- **Fetches**: the `care-advice` and `health-check` skills ask Claude to search the web with its own search tools so that answers come with sources. Searches contain species and problem keywords, never your personal details.
-- No hooks, no MCP servers, no network calls of its own, no credentials.
+- **Keeps** your tank notes as plain files in an `aquarium` folder, in the folder you work in or your home folder. In Claude chat it uses Claude's own memory instead. The plugin uploads nothing.
+- **Contains** only Markdown instructions, JSON examples and an icon. There are no programs in it.
+- **Looks things up** only through Claude's own web search, so that answers come with sources. Searches hold species and problem keywords, never your personal details.
 
-## Install
+## Get it
 
-**Claude Code** (from GitHub), in a session:
+Add Aquascape Diary from the plugin directory in Claude, or add this GitHub repository as a plugin marketplace in Claude Code. Then open Claude in a folder where you want to keep your `aquarium` notes and say something like *"I just set up a 10 L tank with 3 neon tetras"*.
 
-```
-/plugin install aquascape-diary --marketplace phudinh153/aquascape-diary
-```
-
-**Claude Code** (local folder, for development): `claude --plugin-dir ./aquascape-diary`
-
-Then open Claude Code in a folder where you want to keep your `aquarium/` data and say something like *"I just set up a 10 L tank with 3 neon tetras"*.
-
-**Your location**: set `country` (ISO code such as `VN`, `TH`, `US`) and `location` in `aquarium/profile.json`. Advice then uses local climate, local shops and products, and sources in your language first. Bundled locale notes live in `skills/care-advice/references/locales/` (Vietnam so far). For other countries the plugin researches and saves its own `aquarium/locale.txt` the first time. Pull requests with new locale files are welcome.
+**Your location**: set `country` (ISO code such as `VN`, `TH`, `US`) and `location` in `aquarium/profile.json`. Advice then uses local climate, local shops and products, and sources in your language first. Bundled locale notes live in `skills/care-advice/references/locales/` (Vietnam so far). For other countries the plugin researches and saves its own `aquarium/locale.txt` the first time. New locale files are welcome.
 
 **Bilingual mode**: set `"language": "en+vi"` (or `en+th`, `en+id`...) to get English replies with a translation after uncommon words, such as "moult (lột xác)".
 

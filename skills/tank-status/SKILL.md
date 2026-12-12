@@ -5,7 +5,7 @@ description: Shows a short dashboard for the user's aquarium, covering checks th
 
 # Tank status
 
-1. Find the data folder and tank as described in the `tank-keeper` skill (`./aquarium/`, then `~/aquarium/`). If no tank is named, use `profile.default_tank`.
+1. Find the data folder and tank as described in the `tank-keeper` skill (the `aquarium` folder in the working directory, then in the home folder). If no tank is named, use `profile.default_tank`.
 2. Read `tank.json` and work out, using today's date in the keeper's time zone:
    - **Overdue**: milestones with `status: "pending"` and a `due` date before today, for active or planned items only (skip items that are `lost` or `rehomed`), with how many days late.
    - **Due soon**: pending milestones due within the next 3 days.

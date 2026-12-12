@@ -14,9 +14,11 @@ Look for the data folder in this order and use the first that exists:
 2. the `aquarium` folder in the user's home folder
 
 If neither exists, ask once whether to create an `aquarium` folder in the current working directory, then create it with:
-- `aquarium/profile.json`: who the keeper is (language, country and city, climate, currency, budget, effort, research preference). See the schema reference.
-- `aquarium/<tank-id>/tank.json`: the current state of one tank.
-- `aquarium/<tank-id>/journal.txt`: an append-only log, one line per event.
+Save the profile and tank files as JSON files and the journal as a plain-text file, each with the usual extension for its format.
+
+- the profile file `aquarium/profile` (JSON): who the keeper is (language, country and city, climate, currency, budget, effort, research preference). See the schema reference.
+- the tank file `aquarium/<tank-id>/tank` (JSON): the current state of one tank.
+- the journal `aquarium/<tank-id>/journal` (plain text): an append-only log, one line per event.
 - `aquarium/<tank-id>/photos/`: optional, for images the user shares that are worth keeping.
 
 If there is no writable file system (for example a plain chat), keep the same structure in whatever persistent memory tool you have. If you have none, show the updated JSON block at the end of your reply so the user can save it.
@@ -25,16 +27,16 @@ Reference files in this plugin are Markdown files, named below without their ext
 
 ## Every time the user tells you about the tank
 
-1. Read `profile.json` and the relevant `tank.json` first. Answer in the language set in `profile.language` (see "Language" below).
+1. Read the profile file and the relevant tank file first. Answer in the language set in the profile's `language` field (see "Language" below).
 2. Work out what changed: added, died, rehomed, bought, moved, trimmed, reading taken, behaviour seen, plan made, decision changed.
-3. Update `tank.json`:
+3. Update the tank file:
    - Change counts and statuses, never delete history. A dead fish lowers `count`; when the count reaches 0 set `status: "lost"`. Record the loss in the journal with the suspected cause.
    - Use ISO dates (YYYY-MM-DD) in the user's local time zone. Turn "yesterday" or "this morning" into a real date.
    - Give every item a short, stable, kebab-case `id`.
    - Readings go in `parameters` with `source: "manual"` (sensors will later write `source: "sensor"`).
    - Prices go in `purchases` with the currency from the profile.
    - Decisions and plans go in `plans`. Replace a plan the user changes; don't keep both.
-4. Append one line to `journal.txt`: `- YYYY-MM-DD [tag] what happened`. Tags: setup, livestock, plant, equipment, reading, health, maintenance, milestone, purchase, plan.
+4. Append one line to the journal: `- YYYY-MM-DD [tag] what happened`. Tags: setup, livestock, plant, equipment, reading, health, maintenance, milestone, purchase, plan.
 5. Check the file before you save it: it must be valid JSON, every item must have a unique `id`, all dates must be `YYYY-MM-DD`, livestock `status` must be one of `planned`, `active`, `lost` or `rehomed`, milestone `status` must be one of `pending`, `done`, `failed` or `skipped`, and `count` must be a whole number. Fix anything that's wrong.
 6. Tell the user in one or two lines what you recorded. Don't paste the whole file.
 
@@ -48,12 +50,12 @@ When the user reports something that meets a milestone's criteria, set `status: 
 
 ## Language
 
-`profile.language` is one of:
+The profile's `language` field is one of:
 - `en`: English.
 - a language code such as `vi`, `th` or `en`: reply in that language.
 - `en+<code>`, such as `en+vi`: English, and after each uncommon or technical English word add its meaning in that language in brackets, for example "moult (lột xác)", "pecking order (thứ bậc)". Don't translate common words.
 
-When creating `profile.json`, ask where the keeper lives (city and country) if you don't know. Advice, products and climate checks depend on it.
+When creating the profile file, ask where the keeper lives (city and country) if you don't know. Advice, products and climate checks depend on it.
 
 ## Safety and honesty
 

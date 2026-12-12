@@ -2,7 +2,7 @@
 
 ## Climate and water (check details for the keeper's city)
 
-- The south (e.g. Ho Chi Minh City) is hot all year. A small tank without cooling often sits at 28-31°C. In the north (Hanoi) winters are cool, so a small heater may matter instead. Always compare a species' range with the tank's **real** readings.
+- The south (for example Ho Chi Minh City) is hot all year. A small tank without cooling often sits at 28-31°C. In the north (Hanoi) winters are cool, so a small heater may matter instead. Always compare a species' range with the tank's **real** readings.
 - Small tanks heat and cool fast, so cooling with a clip-on fan plus evaporation is the low-cost first step. Topping up evaporated water is then a daily or every-few-days routine.
 - Tap water is treated with chlorine, so use a dechlorinator or let it stand. For top-ups, purified bottled water (nước tinh khiết) keeps TDS from creeping up; mineral water (nước khoáng) adds minerals and is usually not what you want.
 - Power cuts happen. Battery air pumps and not overstocking are cheap insurance.

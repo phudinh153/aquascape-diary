@@ -5,8 +5,8 @@ description: Shows a short dashboard for the user's aquarium, covering checks th
 
 # Tank status
 
-1. Find the data folder and tank as described in the `tank-keeper` skill (the `aquarium` folder in the working directory, then in the home folder). If no tank is named, use `profile.default_tank`.
-2. Read `tank.json` and work out, using today's date in the keeper's time zone:
+1. Find the data folder and tank as described in the `tank-keeper` skill (the `aquarium` folder in the working directory, then in the home folder). If no tank is named, use the profile's `default_tank` field.
+2. Read the tank file and work out, using today's date in the keeper's time zone:
    - **Overdue**: milestones with `status: "pending"` and a `due` date before today, for active or planned items only (skip items that are `lost` or `rehomed`), with how many days late.
    - **Due soon**: pending milestones due within the next 3 days.
    - **Coming up**: the next five pending milestones after that.
@@ -14,7 +14,7 @@ description: Shows a short dashboard for the user's aquarium, covering checks th
    - **Achievements**: how many milestones are `done` and `failed`, and the last three passed.
    - **Latest readings**: the last three entries in `parameters`.
    - **Tank age**: days since `setup_date`.
-3. Read the last ~10 lines of `journal.txt` for context.
+3. Read the last ~10 lines of the journal for context.
 4. Reply in the profile language, in this order and kept short:
    - **Today**: up to three concrete actions, most important first. Turn overdue milestones into questions ("Have you seen a moult yet?") so the user can close them.
    - **Watch**: anything risky, such as a reading outside the comfort range of something in the tank, a long gap since the last top-up, or a recent loss.

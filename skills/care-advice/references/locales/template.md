@@ -1,10 +1,10 @@
 # Locale files
 
-One file per country, named by ISO 3166 code in lower case (`vn`, `th`, `us`). Care advice loads the keeper's own `aquarium/locale.txt` first, then the bundled file for `profile.country`.
+One file per country, named by ISO 3166 code in lower case (`vn`, `th`, `us`). Care advice loads the keeper's own locale notes `aquarium/locale` first, then the bundled file for the profile's `country` field.
 
 ## When no file exists for the keeper's country
 
-Research these points (in the local language first), cite where each came from, and save the result as `aquarium/locale.txt`. Tell the keeper in one line that you did. Refresh it if it is more than a year old or the keeper moves.
+Research these points (in the local language first), cite where each came from, and save the result as the keeper's locale notes `aquarium/locale` (plain text). Tell the keeper in one line that you did. Refresh it if it is more than a year old or the keeper moves.
 
 ## Template
 

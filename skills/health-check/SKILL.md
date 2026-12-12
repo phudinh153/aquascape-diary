@@ -9,7 +9,7 @@ You can't make a diagnosis from a photo. You can triage (sàng lọc): describe 
 
 ## Steps
 
-1. **Load context.** Read `tank.json` and the recent `journal.txt` lines (see the `tank-keeper` skill). Note when the animal was added, the latest readings, recent changes, and every other species in the tank, since that limits which treatments are safe.
+1. **Load context.** Read the tank file and the recent journal lines (see the `tank-keeper` skill). Note when the animal was added, the latest readings, recent changes, and every other species in the tank, since that limits which treatments are safe.
 2. **Look carefully** at each image or frame and write down what you see before you interpret it, using the symptom reference at `skills/health-check/references/symptoms` in this plugin:
    body (spots, fuzz, ulcers, bloating, thinness), fins (torn, clamped, frayed edges), gills, eyes, colour, posture and swimming, and for shrimp: moult state, colour, activity.
    If the picture is blurry, too small or lit from the wrong side, say what kind of shot would help (side view, close-up, a still frame of the fish).

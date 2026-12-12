@@ -8,7 +8,7 @@ Built for small (5–30 L) planted tanks kept by busy people in hot climates, on
 
 | Skill | Use it when | Command |
 |---|---|---|
-| `tank-keeper` | You add, lose, buy or notice anything, or log a reading. It updates `tank.json` and the journal, and creates milestones for new arrivals. | `/aquascape-diary:tank-keeper` (also triggers automatically) |
+| `tank-keeper` | You add, lose, buy or notice anything, or log a reading. It updates the tank file and the journal, and creates milestones for new arrivals. | `/aquascape-diary:tank-keeper` (also triggers automatically) |
 | `tank-status` | "How's my tank?", "What should I do today?", or after a trip away. Shows overdue checks, routine tasks and milestones passed. | `/aquascape-diary:tank-status` |
 | `care-advice` | Any care question: stocking, compatibility, heat, algae, feeding. Researches the web, checks sources from your country and language first, cites links, and fits the answer to your tank, climate and local shops. | `/aquascape-diary:care-advice` |
 | `health-check` | You share a photo or video, or report symptoms. Describes what's visible, ranks likely causes with a confidence level, suggests safe first steps, and schedules a recheck. | `/aquascape-diary:health-check` |
@@ -25,10 +25,10 @@ Plain files, so you own them and an app or IoT device can read them later:
 
 ```
 aquarium/
-├── profile.json          # language (en | vi | en+vi), location, budget, preferences
+├── profile               # language (en | vi | en+vi), location, budget, preferences
 └── <tank-id>/
-    ├── tank.json         # current state: livestock, plants, equipment, milestones, readings, purchases
-    ├── journal.txt        # append-only log, one line per event
+    ├── tank              # current state: livestock, plants, equipment, milestones, readings, purchases
+    ├── journal           # append-only log, one line per event
     └── photos/
 ```
 
@@ -46,7 +46,7 @@ Milestone templates are in `skills/tank-keeper/references/milestone-templates`.
 
 Add Aquascape Diary from the plugin directory in Claude, or add this GitHub repository as a plugin marketplace in Claude Code. Then open Claude in a folder where you want to keep your `aquarium` notes and say something like *"I just set up a 10 L tank with 3 neon tetras"*.
 
-**Your location**: set `country` (ISO code such as `VN`, `TH`, `US`) and `location` in `aquarium/profile.json`. Advice then uses local climate, local shops and products, and sources in your language first. Bundled locale notes live in `skills/care-advice/references/locales/` (Vietnam so far). For other countries the plugin researches and saves its own `aquarium/locale.txt` the first time. New locale files are welcome.
+**Your location**: set `country` (ISO code such as `VN`, `TH`, `US`) and `location` in the profile file `aquarium/profile` (JSON). Advice then uses local climate, local shops and products, and sources in your language first. Bundled locale notes live in `skills/care-advice/references/locales/` (Vietnam so far). For other countries the plugin researches and saves its own locale notes in the `aquarium` folder the first time. New locale files are welcome.
 
 **Bilingual mode**: set `"language": "en+vi"` (or `en+th`, `en+id`...) to get English replies with a translation after uncommon words, such as "moult (lột xác)".
 

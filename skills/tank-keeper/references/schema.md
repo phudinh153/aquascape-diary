@@ -2,7 +2,7 @@
 
 All files are UTF-8 JSON or Markdown. Dates are `YYYY-MM-DD`. Unknown values are `null`; omit fields you don't need.
 
-## aquarium/profile.json
+## Profile file: aquarium/profile (JSON)
 
 | Field | Type | Notes |
 |---|---|---|
@@ -10,16 +10,16 @@ All files are UTF-8 JSON or Markdown. Dates are `YYYY-MM-DD`. Unknown values are
 | language | string | Reply language code (`en`, `vi`, `th`...) or `en+<code>` for English with translations after uncommon words |
 | country | string | ISO 3166 code such as `VN`. Picks the locale file and the search language |
 | location | string | City (and region). Drives climate and shop advice |
-| climate_note | string | e.g. "hot all year, water 28-31°C" |
-| currency | string | e.g. `VND` |
+| climate_note | string | for example "hot all year, water 28-31°C" |
+| currency | string | for example `VND` |
 | preferences | object | Free-form: budget, effort, water_changes, research, away_often... |
 | default_tank | string | Tank id used when the user doesn't name one |
 
-## aquarium/locale.txt (optional)
+## Locale notes: aquarium/locale (plain text, optional)
 
 Local context the plugin researched for the keeper's country and city: climate by season, tap water, local names, shops, communities and rules. Same layout as `skills/care-advice/references/locales/template`.
 
-## aquarium/<tank-id>/tank.json
+## Tank file: aquarium/<tank-id>/tank (JSON)
 
 | Field | Type | Notes |
 |---|---|---|
@@ -28,7 +28,7 @@ Local context the plugin researched for the keeper's country and city: climate b
 | setup_date | date | Day the tank was filled |
 | volume_l | number | Net water volume if known |
 | dimensions_cm | [L, W, H] | |
-| goals | string[] | e.g. "low maintenance", "shrimp breeding" |
+| goals | string[] | for example "low maintenance", "shrimp breeding" |
 | equipment | Item[] | type: filter, light, heater, fan, co2, sensor, timer, other. Extra fields allowed (watts, schedule) |
 | substrate, hardscape | string[] | |
 | plants | Item[] | |
@@ -89,6 +89,6 @@ Include only the values that were measured. `source` is `manual` or `sensor`.
 {"date": "2026-11-29", "item": "Aqua soil 1kg", "price": 75000, "currency": "VND", "shop": "optional"}
 ```
 
-## aquarium/<tank-id>/journal.txt
+## Journal: aquarium/<tank-id>/journal (plain text)
 
 Append-only. One event per line: `- YYYY-MM-DD [tag] text`. Tags: setup, livestock, plant, equipment, reading, health, maintenance, milestone, purchase, plan.

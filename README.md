@@ -1,6 +1,8 @@
 # Aquascape Diary
 
-![Aquascape Diary icon](.claude-plugin/icon.png)
+<p align="center">
+  <img src=".claude-plugin/icon.png" alt="Aquascape Diary" width="220" />
+</p>
 
 A Claude plugin for nano aquarium keepers. It remembers everything in your tank, tracks milestones for every fish, shrimp, snail and plant, gives researched low-cost care advice localised to your country (local-language sources, climate and shops first), and triages fish health from photos.
 

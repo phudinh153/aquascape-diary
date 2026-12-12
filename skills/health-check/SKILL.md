@@ -10,7 +10,7 @@ You can't make a diagnosis from a photo. You can triage (sàng lọc): describe 
 ## Steps
 
 1. **Load context.** Read `tank.json` and the recent `journal.md` lines (see the `tank-keeper` skill). Note when the animal was added, the latest readings, recent changes, and every other species in the tank, since that limits which treatments are safe.
-2. **Look carefully** at each image or frame and write down what you see before you interpret it, using `${CLAUDE_PLUGIN_ROOT}/skills/health-check/references/symptoms.md`:
+2. **Look carefully** at each image or frame and write down what you see before you interpret it, using the symptom reference at `skills/health-check/references/symptoms.md` in this plugin:
    body (spots, fuzz, ulcers, bloating, thinness), fins (torn, clamped, frayed edges), gills, eyes, colour, posture and swimming, and for shrimp: moult state, colour, activity.
    If the picture is blurry, too small or lit from the wrong side, say what kind of shot would help (side view, close-up, a still frame of the fish).
 3. **Ask only for what's missing**, at most four quick questions: temperature now, any change in the last 7 days (new animal, water, food, medicine, heat), how many animals are affected, and whether it is eating.
@@ -22,7 +22,7 @@ You can't make a diagnosis from a photo. You can triage (sàng lọc): describe 
 6. **First steps**, cheapest and lowest-risk first: check the water, stabilise the temperature, reduce feeding, isolate in a cup or breeder box if needed. Only name a medicine after checking it is safe for everything else in the tank (shrimp and snails are copper-sensitive) and say where to buy it locally if the user asks.
 7. **Log and follow up** using the `tank-keeper` skill:
    - Add a journal line: `- YYYY-MM-DD [health] <animal>: <signs>; suspected <cause> (<confidence>)`.
-   - Add a health recheck milestone to that animal, due 2 days from now (see the end of `${CLAUDE_PLUGIN_ROOT}/skills/tank-keeper/references/milestone-templates.md`).
+   - Add a health recheck milestone to that animal, due 2 days from now (see the end of `skills/tank-keeper/references/milestone-templates.md` in this plugin).
    - If an animal died, lower `count`, set `status: "lost"` when the count reaches 0, and mark any open milestones `failed`.
 
 Answer in the profile language. Be calm and direct, and don't make it sound scarier than it is.

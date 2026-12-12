@@ -15,6 +15,7 @@ description: Shows a short dashboard for the user's aquarium, covering checks th
    - **Latest readings**: the last three entries in `parameters`.
    - **Tank age**: days since `setup_date`.
 3. Read the last ~10 lines of the journal for context.
+   - **Calendar (optional, opt-in).** If the keeper has a calendar connected to Claude and the profile's `calendar` preference is "yes", look at the next 14 days for travel or very busy days. If a trip is coming, suggest the `away-mode` skill. Move routine tasks to free days before a busy stretch. If the preference is not set, ask once whether they want this, and save the answer through `tank-keeper`.
 4. Reply in the profile language, in this order and kept short:
    - **Today**: up to three concrete actions, most important first. Turn overdue milestones into questions ("Have you seen a moult yet?") so the user can close them.
    - **Watch**: anything risky, such as a reading outside the comfort range of something in the tank, a long gap since the last top-up, or a recent loss.

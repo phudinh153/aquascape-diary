@@ -13,6 +13,7 @@ All files are UTF-8 JSON or Markdown. Dates are `YYYY-MM-DD`. Unknown values are
 | climate_note | string | for example "hot all year, water 28-31°C" |
 | currency | string | for example `VND` |
 | preferences | object | Free-form: budget, effort, water_changes, research, away_often... |
+| calendar | string | Optional: "yes" if the keeper allows reading their connected calendar for trips and busy days, "no" if not. Ask before first use |
 | default_tank | string | Tank id used when the user doesn't name one |
 
 ## Locale notes: aquarium/locale (plain text, optional)

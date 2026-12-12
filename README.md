@@ -14,6 +14,8 @@ Going away? It plans feeding, top-ups, light and heat for the length of your tri
 
 You can also share a photo or video of a fish or shrimp. It describes what it sees, ranks the likely causes with a confidence level, suggests safe first steps, and reminds you to check again two days later.
 
+If you have connected a calendar to Claude, the plugin can, with your permission, notice upcoming trips and busy weeks to plan care around them and offer to add reminders. It asks first and only looks for dates.
+
 Your notes stay in a folder called aquarium on your own computer. The plugin contains only written instructions and an icon.
 
 ## Skills

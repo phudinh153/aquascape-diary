@@ -1,7 +1,7 @@
 {
   "name": "aquascape-diary",
   "displayName": "Aquascape Diary",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "A diary and tutor for your aquarium: remembers everything in the tank, tracks milestones for each fish, shrimp and plant, gives researched low-cost care advice localised to your country, and triages fish health from photos.",
   "author": {
     "name": "phudinh153"

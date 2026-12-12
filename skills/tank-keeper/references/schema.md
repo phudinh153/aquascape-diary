@@ -41,53 +41,62 @@ Local context the plugin researched for the keeper's country and city: climate b
 
 ### Item (plant, livestock, equipment)
 
-```json
-{
-  "id": "neon",
-  "name": "Neon tetra",
-  "name_vi": "cá neon",
-  "species": "Paracheirodon innesi",
-  "count": 3,
-  "added": "2026-12-08",
-  "status": "active",
-  "source": "local shop",
-  "position": "midwater",
-  "notes": ["Schooling fish, prefers 22-26°C"],
-  "milestones": []
-}
-```
+| Field | Type | Notes |
+|---|---|---|
+| id | string | Unique within the tank, kebab-case, for example neon |
+| name, name_vi | string | Common name, and a local-language name if useful |
+| species | string | Scientific name, for example Paracheirodon innesi |
+| count | int | Whole number |
+| added | date | Day it went into the tank |
+| status | string | See below |
+| source, position | string | Where it came from, where it sits in the tank |
+| notes | string[] | Short facts and observations |
+| milestones | Milestone[] | Per-item milestones |
 
 `status` for livestock: `planned` (decided, not added yet), `active`, `lost` (all died), `rehomed`. Plants and equipment use `active`/`removed`.
 
 ### Milestone
 
-```json
-{"key": "week_one", "label": "Clean first week", "criteria": "No losses, spots or clamped fins",
- "due": "2026-12-15", "status": "pending", "done_on": null}
-```
+| Field | Type | Notes |
+|---|---|---|
+| key | string | For example week_one |
+| label, criteria | string | Short name, and what counts as passing |
+| due | date | Added date plus the template's day |
+| status | string | See below |
+| done_on | date or null | Day it was passed |
 
 `status`: `pending`, `done`, `failed`, `skipped`. Create them from `milestone-templates`.
 
 ### Routine
 
-```json
-{"task": "Top up evaporated water", "every_days": 3, "last_done": "2026-12-08"}
-```
+| Field | Type | Notes |
+|---|---|---|
+| task | string | For example "Top up evaporated water" |
+| every_days | int | How often |
+| last_done | date or null | Last time it was done |
 
 ### Reading
 
-```json
-{"date": "2026-12-10", "temp_c": 29.5, "ph": 7.0, "tds_ppm": 180, "nh3": 0, "no2": 0, "no3": 10, "kh": 4, "gh": 6,
- "source": "manual", "note": "afternoon"}
-```
+| Field | Type | Notes |
+|---|---|---|
+| date | date | |
+| temp_c, ph, tds_ppm | number | Temperature in °C, pH, TDS in ppm |
+| nh3, no2, no3 | number | Ammonia, nitrite and nitrate in ppm |
+| kh, gh | number | Carbonate and general hardness in dKH and dGH |
+| source | string | manual or sensor |
+| note | string | For example "afternoon" |
 
 Include only the values that were measured. `source` is `manual` or `sensor`.
 
 ### Purchase
 
-```json
-{"date": "2026-11-29", "item": "Aqua soil 1kg", "price": 75000, "currency": "VND", "shop": "optional"}
-```
+| Field | Type | Notes |
+|---|---|---|
+| date | date | |
+| item | string | For example "Aqua soil 1kg" |
+| price | number | In the currency below |
+| currency | string | For example VND |
+| shop | string | Optional |
 
 ## Journal: aquarium/<tank-id>/journal (plain text)
 

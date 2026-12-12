@@ -4,9 +4,7 @@ The day numbers are keeper heuristics, not science. Most losses from transport a
 
 To create milestones, add each row's **Day** to the date the item was added, which gives the `due` date. For example, added 2026-12-08 + day 7 = due 2026-12-15. Write one milestone object per row:
 
-```json
-{"key": "<key>", "label": "<label>", "criteria": "<criteria>", "due": "<added + day>", "status": "pending", "done_on": null}
-```
+Each milestone has these fields: key and label from the row, criteria from the row, due set to the added date plus the day, status set to pending, and done_on left empty (null).
 
 ## fish_new_arrival
 

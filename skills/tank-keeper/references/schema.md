@@ -17,7 +17,7 @@ All files are UTF-8 JSON or Markdown. Dates are `YYYY-MM-DD`. Unknown values are
 
 ## aquarium/locale.md (optional)
 
-Local context the plugin researched for the keeper's country and city: climate by season, tap water, local names, shops, communities and rules. Same layout as `skills/care-advice/references/locales/README.md`.
+Local context the plugin researched for the keeper's country and city: climate by season, tap water, local names, shops, communities and rules. Same layout as `skills/care-advice/references/locales/template.md`.
 
 ## aquarium/<tank-id>/tank.json
 

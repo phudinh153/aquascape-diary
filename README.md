@@ -59,12 +59,6 @@ Then open Claude Code in a folder where you want to keep your `aquarium/` data a
 
 **Bilingual mode**: set `"language": "en+vi"` (or `en+th`, `en+id`...) to get English replies with a translation after uncommon words, such as "moult (lột xác)".
 
-## Development
-
-```bash
-claude plugin validate . --profile directory
-```
-
 ## Roadmap
 
 - [x] v0.1: memory, milestones, researched advice, photo triage

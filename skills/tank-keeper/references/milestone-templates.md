@@ -23,7 +23,7 @@ To create milestones, add each row's **Day** to the date the item was added, whi
 | Key | Day | Label | Criteria |
 |---|---|---|---|
 | day_one | 1 | Test shrimp alive after 24h | All test shrimp alive, grazing, not darting or swimming frantically |
-| first_moult | 7 | Alive and moulting | All alive after a week, and at least one clean moult (an empty shell) seen with no stuck moults |
+| first_moult | 7 | Alive and moulting | All alive after a week, and at least one clean moult (a cast-off skin) seen with no stuck moults |
 | add_group | 10 | Gate: add the main group | Add the full group only if both checkpoints above passed |
 
 ## shrimp_colony

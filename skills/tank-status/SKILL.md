@@ -14,7 +14,7 @@ description: Shows a short dashboard for the user's aquarium, covering checks th
    - **Achievements**: how many milestones are `done` and `failed`, and the last three passed.
    - **Latest readings**: the last three entries in `parameters`.
    - **Tank age**: days since `setup_date`.
-3. Read the last ~10 lines of `journal.md` for context.
+3. Read the last ~10 lines of `journal.txt` for context.
 4. Reply in the profile language, in this order and kept short:
    - **Today**: up to three concrete actions, most important first. Turn overdue milestones into questions ("Have you seen a moult yet?") so the user can close them.
    - **Watch**: anything risky, such as a reading outside the comfort range of something in the tank, a long gap since the last top-up, or a recent loss.

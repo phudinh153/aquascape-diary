@@ -15,9 +15,9 @@ All files are UTF-8 JSON or Markdown. Dates are `YYYY-MM-DD`. Unknown values are
 | preferences | object | Free-form: budget, effort, water_changes, research, away_often... |
 | default_tank | string | Tank id used when the user doesn't name one |
 
-## aquarium/locale.md (optional)
+## aquarium/locale.txt (optional)
 
-Local context the plugin researched for the keeper's country and city: climate by season, tap water, local names, shops, communities and rules. Same layout as `skills/care-advice/references/locales/template.md`.
+Local context the plugin researched for the keeper's country and city: climate by season, tap water, local names, shops, communities and rules. Same layout as `skills/care-advice/references/locales/template`.
 
 ## aquarium/<tank-id>/tank.json
 
@@ -66,7 +66,7 @@ Local context the plugin researched for the keeper's country and city: climate b
  "due": "2026-12-15", "status": "pending", "done_on": null}
 ```
 
-`status`: `pending`, `done`, `failed`, `skipped`. Create them from `milestone-templates.md`.
+`status`: `pending`, `done`, `failed`, `skipped`. Create them from `milestone-templates`.
 
 ### Routine
 
@@ -89,6 +89,6 @@ Include only the values that were measured. `source` is `manual` or `sensor`.
 {"date": "2026-11-29", "item": "Aqua soil 1kg", "price": 75000, "currency": "VND", "shop": "optional"}
 ```
 
-## aquarium/<tank-id>/journal.md
+## aquarium/<tank-id>/journal.txt
 
 Append-only. One event per line: `- YYYY-MM-DD [tag] text`. Tags: setup, livestock, plant, equipment, reading, health, maintenance, milestone, purchase, plan.

@@ -16,12 +16,12 @@ Look for the data folder in this order and use the first that exists:
 If neither exists, ask once whether to create `./aquarium/`, then create it with:
 - `aquarium/profile.json`: who the keeper is (language, country and city, climate, currency, budget, effort, research preference). See the schema reference.
 - `aquarium/<tank-id>/tank.json`: the current state of one tank.
-- `aquarium/<tank-id>/journal.md`: an append-only log, one line per event.
+- `aquarium/<tank-id>/journal.txt`: an append-only log, one line per event.
 - `aquarium/<tank-id>/photos/`: optional, for images the user shares that are worth keeping.
 
 If there is no writable file system (for example a plain chat), keep the same structure in whatever persistent memory tool you have. If you have none, show the updated JSON block at the end of your reply so the user can save it.
 
-The full field list is in the schema reference at `skills/tank-keeper/references/schema.md` in this plugin. A worked example is in `examples/aquarium/` in this plugin.
+Reference files in this plugin are Markdown files, named below without their extension. The full field list is in the schema reference at `skills/tank-keeper/references/schema` in this plugin. A worked example is in `examples/aquarium/` in this plugin.
 
 ## Every time the user tells you about the tank
 
@@ -34,13 +34,13 @@ The full field list is in the schema reference at `skills/tank-keeper/references
    - Readings go in `parameters` with `source: "manual"` (sensors will later write `source: "sensor"`).
    - Prices go in `purchases` with the currency from the profile.
    - Decisions and plans go in `plans`. Replace a plan the user changes; don't keep both.
-4. Append one line to `journal.md`: `- YYYY-MM-DD [tag] what happened`. Tags: setup, livestock, plant, equipment, reading, health, maintenance, milestone, purchase, plan.
+4. Append one line to `journal.txt`: `- YYYY-MM-DD [tag] what happened`. Tags: setup, livestock, plant, equipment, reading, health, maintenance, milestone, purchase, plan.
 5. Check the file before you save it: it must be valid JSON, every item must have a unique `id`, all dates must be `YYYY-MM-DD`, livestock `status` must be one of `planned`, `active`, `lost` or `rehomed`, milestone `status` must be one of `pending`, `done`, `failed` or `skipped`, and `count` must be a whole number. Fix anything that's wrong.
 6. Tell the user in one or two lines what you recorded. Don't paste the whole file.
 
 ## Milestones
 
-When a new animal, plant or tank is added, create its milestones from a template in `skills/tank-keeper/references/milestone-templates.md` in this plugin. Each due date is the date it was added plus the template's day count. Work the dates out carefully across month ends.
+When a new animal, plant or tank is added, create its milestones from a template in `skills/tank-keeper/references/milestone-templates` in this plugin. Each due date is the date it was added plus the template's day count. Work the dates out carefully across month ends.
 
 Templates: `fish_new_arrival`, `shrimp_test_batch`, `shrimp_colony`, `snail_new`, `plant_new`, `tank_cycle`, `tank_stability`. Put the milestones in that item's `milestones` array. Tank-wide ones go in the top-level `milestones`. Adjust days or criteria when research on the species says otherwise, and say why.
 

@@ -21,7 +21,7 @@ If neither exists, ask once whether to create `./aquarium/`, then create it with
 
 If there is no writable file system (for example a plain chat), keep the same structure in whatever persistent memory tool you have. If you have none, show the updated JSON block at the end of your reply so the user can save it.
 
-The full field list is in `${CLAUDE_PLUGIN_ROOT}/skills/tank-keeper/references/schema.md`. A worked example is in `${CLAUDE_PLUGIN_ROOT}/examples/aquarium/`.
+The full field list is in the schema reference at `skills/tank-keeper/references/schema.md` in this plugin. A worked example is in `examples/aquarium/` in this plugin.
 
 ## Every time the user tells you about the tank
 
@@ -40,7 +40,7 @@ The full field list is in `${CLAUDE_PLUGIN_ROOT}/skills/tank-keeper/references/s
 
 ## Milestones
 
-When a new animal, plant or tank is added, create its milestones from a template in `${CLAUDE_PLUGIN_ROOT}/skills/tank-keeper/references/milestone-templates.md`. Each due date is the date it was added plus the template's day count. Work the dates out carefully across month ends.
+When a new animal, plant or tank is added, create its milestones from a template in `skills/tank-keeper/references/milestone-templates.md` in this plugin. Each due date is the date it was added plus the template's day count. Work the dates out carefully across month ends.
 
 Templates: `fish_new_arrival`, `shrimp_test_batch`, `shrimp_colony`, `snail_new`, `plant_new`, `tank_cycle`, `tank_stability`. Put the milestones in that item's `milestones` array. Tank-wide ones go in the top-level `milestones`. Adjust days or criteria when research on the species says otherwise, and say why.
 

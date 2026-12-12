@@ -1,6 +1,10 @@
 # Aquascape Diary
 
 <p align="center">
+  <img src="Serene%20Mossy%20Rock%20Aquascape.png" alt="Serene mossy rock aquascape with aquatic plants and clear water" width="100%" />
+</p>
+
+<p align="center">
   <img src=".claude-plugin/icon.png" alt="Aquascape Diary" width="220" />
 </p>
 

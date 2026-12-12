@@ -23,7 +23,7 @@ Save the profile and tank files as JSON files and the journal as a plain-text fi
 
 If there is no writable file system (for example a plain chat), keep the same structure in whatever persistent memory tool you have. If you have none, show the updated JSON block at the end of your reply so the user can save it.
 
-Reference files in this plugin are Markdown files, named below without their extension. The full field list is in the schema reference at `skills/tank-keeper/references/schema` in this plugin. A worked example is in `examples/aquarium/` in this plugin.
+Reference files in this plugin are Markdown files, named below without their extension. The full field list is in the schema reference at `skills/tank-keeper/references/schema` in this plugin.
 
 ## Every time the user tells you about the tank
 

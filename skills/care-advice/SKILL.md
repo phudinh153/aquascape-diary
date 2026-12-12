@@ -1,6 +1,6 @@
 ---
 name: care-advice
-description: Gives aquarium care advice that is researched on the web and cited, checking sources from the user's own country and language first, and fits the user's own tank, local climate, local shops, budget and effort level. Use for any question about fish, shrimp, snails, plants, algae, water, equipment, stocking, compatibility, feeding, or whether to buy or add something.
+description: Gives aquarium care advice that is researched on the web and cited, checking sources from the user's own country and language first, and fits the user's own tank, local climate, local shops, budget and effort level. Use for any question about fish, shrimp, snails, plants, algae, water, equipment, feeding, or general care. For whether a new animal or plant fits the tank, use the stocking-check skill.
 ---
 
 # Researched care advice

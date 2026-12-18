@@ -1,5 +1,18 @@
 # Vietnam (VN)
 
+## Search scope
+
+| Setting | Value |
+|---|---|
+| Domain filter for pass 1 | vn |
+| Search language | Vietnamese first, then English |
+| Regional fallback | Singapore, Thailand, Malaysia (same species, shops and tropical heat) |
+| Known local shop and hobby sites | Extrabio, Aquarium Care, Tép Xinh, Thủy Sinh Tím, Thủy Sinh Xanh, Petmart, Yeupet forum |
+| Known regional sites | Gensou (Singapore) |
+| Local communities off the vn domain | Vietnamese Facebook groups for thủy sinh, tép cảnh and cá cảnh; search them in pass 2 |
+
+Shop sites are good for local names, prices and what is actually sold, but check their care numbers against a second source. Many VN shop pages copy each other.
+
 ## Climate and water (check details for the keeper's city)
 
 - The south (for example Ho Chi Minh City) is hot all year. A small tank without cooling often sits at 28-31°C. In the north (Hanoi) winters are cool, so a small heater may matter instead. Always compare a species' range with the tank's **real** readings.

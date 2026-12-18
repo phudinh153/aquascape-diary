@@ -10,7 +10,7 @@ Answer "can I add this?" before money is spent. A clear no now is cheaper than a
 ## Steps
 
 1. **Load context** through the `tank-keeper` skill: volume, dimensions, current livestock with counts, plants, latest temperature and readings, the profile's location and climate, and goals such as low effort or shrimp breeding.
-2. **Research the candidate** through the `care-advice` skill, with at least two sources: adult size, temperature range, pH and hardness range, minimum group size, temperament (peaceful, fin nipper, predator of shrimp or snails), swimming level, and whether it is banned or invasive in the keeper's country.
+2. **Research the candidate** through the `care-advice` skill and its local-first search passes, with at least two sources (local shops also tell you whether it is actually sold nearby and at what price): adult size, temperature range, pH and hardness range, minimum group size, temperament (peaceful, fin nipper, predator of shrimp or snails), swimming level, and whether it is banned or invasive in the keeper's country.
 3. **Run these checks** and mark each one pass, caution or fail:
    - **Room to swim**: adult length compared with tank length. Active schooling fish need a tank several times their adult length.
    - **Temperature overlap**: the candidate's range against the tank's real readings and the local climate, and against every animal already in the tank. Use the hottest time of year for the keeper's location.

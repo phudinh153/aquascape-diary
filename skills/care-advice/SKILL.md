@@ -13,7 +13,8 @@ The keeper wants advice that is **cheap, low effort, and true**. Never answer a 
 2. **Restate the real question** in one line, to yourself. "Can I add X?" really means "is X compatible with this tank's volume, temperature and current animals?"
 3. **Research.** Follow the research guide at `skills/care-advice/references/sources` in this plugin:
    - **Localise first.** Take the country and city from the profile's `country` field and the profile's `location` field. Load local context in this order: the keeper's own locale notes `aquarium/locale` (plain text), then the bundled file at `skills/care-advice/references/locales/<country-code>` (for example `vn`). If neither exists, use `skills/care-advice/references/locales/template` in this plugin to build one and save it as the keeper's locale notes `aquarium/locale` (plain text).
-   - Search in the country's main language first, using the local names for species, products and problems, then search in English.
+   - Search local sites first: run the first search with the web search domain filter set to the locale's domain code (vn for Vietnam), in the country's main language with local names for species, products and problems. Then widen in the order the research guide gives: local language without the filter, regional countries, then English.
+   - If no useful local source turns up, say so in one line in the answer.
    - Check every important fact, such as a temperature range, adult size, pH or toxicity, against at least two independent sources. Prefer species databases and experienced hobbyist write-ups over shop blogs that are selling the product.
    - If sources disagree, say so and give the range.
 4. **Fit it to the tank and the place.** Compare what you found with this tank's data and the local climate (season, hemisphere, typical room temperature), and flag conflicts (for example "neon prefers 22-26°C; your last reading was 29.5°C").

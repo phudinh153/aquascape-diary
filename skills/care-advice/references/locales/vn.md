@@ -5,7 +5,7 @@
 | Setting | Value |
 |---|---|
 | Domain filter for pass 1 | vn |
-| Search language | Vietnamese first, then English |
+| Search language | Vietnamese first, then English. Use the Vietnamese name from the terms table, not the English trade name: in testing, chili rasbora gave mixed results but cá trâm ớt gave a dedicated care page. |
 | Regional fallback | Singapore, Thailand, Malaysia (same species, shops and tropical heat) |
 | Known local shop and hobby sites | Extrabio, Aquarium Care, Tép Xinh, Thủy Sinh Tím, Thủy Sinh Xanh, Petmart, Yeupet forum |
 | Known regional sites | Gensou (Singapore) |
@@ -28,6 +28,9 @@ Shop sites are good for local names, prices and what is actually sold, but check
 | aquascaping | thủy sinh, layout thủy sinh |
 | cherry shrimp | tép đỏ, tép fire red, tép cherry |
 | neon tetra | cá neon |
+| chili rasbora (Boraras brigittae) | cá trâm ớt |
+| Sulawesi shrimp | tép Sulawesi |
+| Thai micro crab | cua nhện, cua nhện Thái |
 | nerite snail / assassin snail / bladder snail | ốc nerite / ốc helena (ốc sát thủ) / ốc bladder (ốc ao nhỏ) |
 | duckweed | bèo tấm |
 | moss | rêu |
